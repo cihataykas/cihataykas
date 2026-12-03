@@ -1,7 +1,10 @@
+# Mustafa Cihat Aykaş
+
+**AI Product Engineer** · Principal Frontend Developer
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
-  <img src="./assets/profile-light.svg" alt="Mustafa Cihat Aykaş, AI Product Engineer and Principal Frontend Developer" width="880" height="242">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/monochrome-product.svg">
+  <img src="./assets/monochrome-product.gif" alt="Monochrome animation of business inputs converging through AI into a product interface" width="896" height="224">
 </picture>
 
 ### Time Doctor
